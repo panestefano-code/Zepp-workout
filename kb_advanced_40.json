@@ -1,0 +1,1139 @@
+{
+  "username": "KB Training",
+  "avatar": "",
+  "shareUrl": "https://img-cdn.zepp.com/20230911/hybrid.png",
+  "title": "KB Advanced 40 min",
+  "description": "5 min warm-up; 5 giri x 6 esercizi 40/20; 5 min cool-down. Step timer; seguire la scheda. Swing solo se autorizzato, altrimenti deadlift.",
+  "trainingIntervals": {
+    "type": "PARENT",
+    "children": [
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "300",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riscaldamento",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "B-stance deadlift - 16 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Goblet Cossack squat - 12 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Floor press unilaterale - 12 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Rematore con appoggio - 16 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Reverse lunge + knee drive - 12 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Swing con KB / deadlift - 16 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "B-stance deadlift - 16 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Goblet Cossack squat - 12 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Floor press unilaterale - 12 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Rematore con appoggio - 16 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Reverse lunge + knee drive - 12 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Swing con KB / deadlift - 16 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "B-stance deadlift - 16 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Goblet Cossack squat - 12 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Floor press unilaterale - 12 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Rematore con appoggio - 16 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Reverse lunge + knee drive - 12 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Swing con KB / deadlift - 16 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "B-stance deadlift - 16 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Goblet Cossack squat - 12 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Floor press unilaterale - 12 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Rematore con appoggio - 16 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Reverse lunge + knee drive - 12 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Swing con KB / deadlift - 16 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "B-stance deadlift - 16 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Goblet Cossack squat - 12 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Floor press unilaterale - 12 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Rematore con appoggio - 16 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Reverse lunge + knee drive - 12 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Swing con KB / deadlift - 16 kg",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "300",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Defaticamento",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      }
+    ],
+    "subTrainingTypeId": 1,
+    "duration": 2400,
+    "round": 1,
+    "templateType": "1"
+  },
+  "modalities": [],
+  "appName": "com.xiaomi.hm.health",
+  "createdAt": 1796478507866,
+  "updatedAt": 1796478507866,
+  "status": "AVAILABLE",
+  "trainingTypeId": 31,
+  "trainingTypeName": "Hybrid 训练"
+}
