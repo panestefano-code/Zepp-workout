@@ -1,0 +1,1148 @@
+{
+  "username": "",
+  "avatar": "",
+  "shareUrl": "https://img-cdn.zepp.com/20230911/hybrid.png",
+  "title": "KB Advanced 40 V2",
+  "description": "5 min riscaldamento fuori template; 5 giri 40/20; 5 min defaticamento fuori template. Rematore con KB e appoggio, 20 s per lato. Squat cosacchi e affondi alternati.",
+  "trainingIntervals": {
+    "type": "PARENT",
+    "children": [
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10200,
+          "actionName": "Stacco con KB",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": [],
+          "strengthWeight": "160-1",
+          "strengthWeightValue": "16",
+          "strengthWeightUnit": "kg"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10024,
+          "actionName": "Goblet Squats",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": [],
+          "strengthWeight": "120-1",
+          "strengthWeightValue": "12",
+          "strengthWeightUnit": "kg"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10015,
+          "actionName": "Push-Ups",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10140,
+          "actionName": "Rematore a busto flesso con manubrio",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": [],
+          "strengthWeight": "120-1",
+          "strengthWeightValue": "12",
+          "strengthWeightUnit": "kg"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10137,
+          "actionName": "Affondi All'indietro",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10164,
+          "actionName": "Squat Cosacchi",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10200,
+          "actionName": "Stacco con KB",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": [],
+          "strengthWeight": "160-1",
+          "strengthWeightValue": "16",
+          "strengthWeightUnit": "kg"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10024,
+          "actionName": "Goblet Squats",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": [],
+          "strengthWeight": "120-1",
+          "strengthWeightValue": "12",
+          "strengthWeightUnit": "kg"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10015,
+          "actionName": "Push-Ups",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10140,
+          "actionName": "Rematore a busto flesso con manubrio",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": [],
+          "strengthWeight": "120-1",
+          "strengthWeightValue": "12",
+          "strengthWeightUnit": "kg"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10137,
+          "actionName": "Affondi All'indietro",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10164,
+          "actionName": "Squat Cosacchi",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10200,
+          "actionName": "Stacco con KB",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": [],
+          "strengthWeight": "160-1",
+          "strengthWeightValue": "16",
+          "strengthWeightUnit": "kg"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10024,
+          "actionName": "Goblet Squats",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": [],
+          "strengthWeight": "120-1",
+          "strengthWeightValue": "12",
+          "strengthWeightUnit": "kg"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10015,
+          "actionName": "Push-Ups",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10140,
+          "actionName": "Rematore a busto flesso con manubrio",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": [],
+          "strengthWeight": "120-1",
+          "strengthWeightValue": "12",
+          "strengthWeightUnit": "kg"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10137,
+          "actionName": "Affondi All'indietro",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10164,
+          "actionName": "Squat Cosacchi",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10200,
+          "actionName": "Stacco con KB",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": [],
+          "strengthWeight": "160-1",
+          "strengthWeightValue": "16",
+          "strengthWeightUnit": "kg"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10024,
+          "actionName": "Goblet Squats",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": [],
+          "strengthWeight": "120-1",
+          "strengthWeightValue": "12",
+          "strengthWeightUnit": "kg"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10015,
+          "actionName": "Push-Ups",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10140,
+          "actionName": "Rematore a busto flesso con manubrio",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": [],
+          "strengthWeight": "120-1",
+          "strengthWeightValue": "12",
+          "strengthWeightUnit": "kg"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10137,
+          "actionName": "Affondi All'indietro",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10164,
+          "actionName": "Squat Cosacchi",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10200,
+          "actionName": "Stacco con KB",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": [],
+          "strengthWeight": "160-1",
+          "strengthWeightValue": "16",
+          "strengthWeightUnit": "kg"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10024,
+          "actionName": "Goblet Squats",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": [],
+          "strengthWeight": "120-1",
+          "strengthWeightValue": "12",
+          "strengthWeightUnit": "kg"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10015,
+          "actionName": "Push-Ups",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10140,
+          "actionName": "Rematore a busto flesso con manubrio",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": [],
+          "strengthWeight": "120-1",
+          "strengthWeightValue": "12",
+          "strengthWeightUnit": "kg"
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10137,
+          "actionName": "Affondi All'indietro",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10164,
+          "actionName": "Squat Cosacchi",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      }
+    ],
+    "subTrainingTypeId": 1,
+    "duration": 1800,
+    "round": 1,
+    "templateType": "1"
+  },
+  "modalities": [],
+  "appName": "com.xiaomi.hm.health",
+  "createdAt": 1796482137917,
+  "updatedAt": 1796482137917,
+  "status": "AVAILABLE",
+  "trainingTypeId": 31,
+  "trainingTypeName": "Hybrid 训练"
+}
