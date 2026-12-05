@@ -1,0 +1,101 @@
+{
+  "username": "Stefano Pane",
+  "avatar": "",
+  "shareUrl": "https://img-cdn.zepp.com/20230911/hybrid.png",
+  "title": "kettlebell",
+  "description": "",
+  "trainingIntervals": {
+    "type": "PARENT",
+    "children": [
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "strengthWeight": "150-1",
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "strengthWeightValue": "15",
+          "strengthWeightUnit": "kg",
+          "actionType": 10114,
+          "actionName": "Clean con due manubri",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "20",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "40",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "strengthWeight": "150-1",
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "strengthWeightValue": "15",
+          "strengthWeightUnit": "kg",
+          "actionType": 10023,
+          "actionName": "Swing con KB",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      },
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "1",
+          "intervalUnit": "1",
+          "intervalUnitValue": "30",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalTypeI18nKey": "gapType_training",
+          "lengthUnitI18nKey": "gap_metric",
+          "actionType": 10230,
+          "actionName": "Riposo",
+          "selfWeightType": 1,
+          "mainPositions": [],
+          "subPositions": []
+        }
+      }
+    ],
+    "subTrainingTypeId": 1,
+    "duration": 900,
+    "round": 1,
+    "templateType": "1"
+  },
+  "modalities": [],
+  "appName": "com.xiaomi.hm.health",
+  "createdAt": 1796475147110,
+  "updatedAt": 1796475147110,
+  "status": "AVAILABLE",
+  "trainingTypeId": 31,
+  "trainingTypeName": "Hybrid 训练"
+}
